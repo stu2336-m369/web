@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก - เว็บไซต์ส่วนตัวของวรรณิภา</title>
+</head>
+<body>
+
+
+    <header>
+        <h1>ยินดีต้อนรับสู่เว็บไซต์ส่วนตัววรรณิภา</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">หน้าแรก</a></li>
+                <li><a href="profile.html">ประวัติส่วนตัว</a></li>
+                <li><a href="pride.html">ความภูมิใจของฉัน</a></li>
+            <li><a href="pride.html">ติดต่อ</a></li>
+               
+                <li><a href="https://www.banglad.ac.th/"target ="-"_blank>ร.รบ้านบางลาด</a></li>
+                 <li><a href="https://thumariya.blogspot.com/" target="_blank">ครูผู้สอน</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <hr>
+
+
+    <main>
+        <section>
+            <h2>สวัสดีผู้มาเยือน!</h2>
+            <p>นี่คือเว็บไซต์ส่วนตัวที่รวบรวมเรื่องราว ประวัติ และสิ่งที่ฉันภาคภูมิใจไว้ที่นี่ คุณสามารถเลือกดูข้อมูลต่างๆ ได้จากเมนูด้านบนเลยครับ/ค่ะ</p>
+        </section>
+    </main>
+
+
+    <hr>
+
+
+    <footer>
+        <p>&copy; 2026 เว็บไซต์ส่วนตัวของวรรณิภา. All Rights Reserved.</p>
+    </footer>
+
+
+</body>
+</html>
